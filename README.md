@@ -7,5 +7,5 @@ Im having problems
 ## My repositories
 
 - [My First Website](https://github.com/ayushnotyours-pixel/Ayush-game-banane-wala)
-- [My current Game](https://github.com/ayushnotyours-pixel/dribbling on mine)
+- [My current Game](https://github.com/ayushnotyours-pixel/dribbling-on-mine)
   
