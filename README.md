@@ -1,3 +1,7 @@
+To play my games on on any of those 2 repos and scroll down and click on github-pages and then click on the first link to play 
+
+Thank you 
+
 I'm Ayush Kumar
 Age-13years
 I usually make website game by AI Claude
